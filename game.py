@@ -12,9 +12,9 @@ def is_win(game):
     # 检查列 (columns)
     if game[0][0] == game[1][0] == game[2][0] and (game[0][0] == 'X' or game[0][0] == 'O'):
         win = True
-    if game[0][1] == game[1][1] == game[2][1] and (game[0][0] == 'X' or game[0][0] == 'O'):  # <-- 注意这里
+    if game[0][1] == game[1][1] == game[2][1] and (game[0][1] == 'X' or game[0][1] == 'O'):  # <-- 注意这里
         win = True
-    if game[0][2] == game[1][2] == game[2][2] and (game[0][0] == 'X' or game[0][0] == 'O'):  # <-- 还有这里
+    if game[0][2] == game[1][2] == game[2][2] and (game[0][2] == 'X' or game[0][2] == 'O'):  # <-- 还有这里
         win = True
         
     return win
